@@ -36,7 +36,7 @@ a { color: inherit; }
 .text-link:hover span { transform: translate(2px, 2px); }
 .text-link-muted { color: var(--muted); }
 .hero-portrait { width: min(100%, 320px); margin: 0 auto; }
-.hero-portrait img { display: block; width: 100%; aspect-ratio: .79; object-fit: cover; object-position: center 16%; border-radius: 48% 48% 3px 3px; box-shadow: 14px 14px 0 var(--accent-soft); }
+.hero-portrait img { display: block; width: 100%; aspect-ratio: .79; object-fit: cover; object-position: center 16%; border-radius: 6px; }
 .hero-portrait figcaption { margin-top: 1.2rem; color: var(--muted); font-size: .78rem; letter-spacing: .03em; }
 .content-section { padding: clamp(3.5rem, 7vw, 5.5rem) 0; border-top: 1px solid var(--line); }
 .section-grid { display: grid; grid-template-columns: minmax(120px, .36fr) minmax(0, 1fr); gap: clamp(2rem, 7vw, 6rem); }
