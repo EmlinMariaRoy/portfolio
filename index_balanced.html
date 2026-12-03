@@ -3,263 +3,160 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emlin Maria Roy | Intel Intern • Full-Stack Developer • M.Tech Student</title>
-  <meta name="description" content="M.Tech student with 11-month Intel InfoSec internship. Built dashboards, automated workflows, created documentation. Full-stack developer with ML & Big Data expertise. 8.79 CGPA." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Emlin Maria Roy — computer science postgraduate interested in information security, data, privacy and the systems people rely on." />
+  <meta name="theme-color" content="#f6f3eb" />
+  <title>Emlin Maria Roy | Computer Science, Security & Data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-orb orb-1"></div>
-  <div class="bg-orb orb-2"></div>
-
-  <header class="nav glass">
-    <div class="brand">EMR.</div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#home" aria-label="Emlin Maria Roy, home">emr<span>.</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </div>
   </header>
 
-  <main>
-    <section class="hero reveal">
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <p class="tag">Intel InfoSec Intern • Fast Learner • Full-Stack Developer</p>
-          <h1>Hi, I'm <span class="accent">Emlin Maria Roy</span></h1>
-          <p class="subtext">
-            11-month Intel InfoSec intern. Created operational reports, automated workflows, and worked 
-            with security tools (Splunk, Wiz, Tenable) in production. Fast learner who's adaptable, 
-            persistent, and committed to delivering results. Strong academics (9.32 B.Tech, 8.79 M.Tech). 
-            Full-stack developer with ML and Big Data expertise.
-          </p>
-          <div class="hero-actions">
-            <a class="btn primary" href="#projects">View Projects</a>
-            <a class="btn ghost" href="#contact">Let's Connect</a>
+  <main id="main" class="page-shell">
+    <section id="home" class="hero">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow">Computer science · Information security · Big data</p>
+        <h1>Hi, I’m <span>Emlin.</span></h1>
+        <p class="hero-lede">I’m interested in the places where security, data and everyday technology meet.</p>
+        <p class="hero-intro">I studied computer science at APJ Abdul Kalam Technological University and VIT Vellore. More recently, I completed an 11-month Information Security internship with Intel’s Remediation &amp; Enforcement Management team. I’m still exploring where I want to specialise, and I’m happy to keep learning by working on real problems.</p>
+        <div class="hero-links">
+          <a class="text-link" href="#experience">A little about my work <span aria-hidden="true">↘</span></a>
+          <a class="text-link text-link-muted" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <figure class="hero-portrait" data-reveal>
+        <img src="profile.jpeg" alt="Portrait of Emlin Maria Roy" fetchpriority="high" />
+        <figcaption>VIT Vellore · Computer Science</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="content-section section-grid">
+      <div class="section-label"><span>01</span><p>About</p></div>
+      <div class="section-content" data-reveal>
+        <h2>Still finding the questions I want to spend time on.</h2>
+        <div class="prose-columns">
+          <p>My studies gave me a grounding in computer science and big data analytics. My internship gave me a closer look at the practical work behind keeping systems dependable: understanding vulnerabilities, following remediation workflows, troubleshooting issues and making useful information easier to see.</p>
+          <p>I’m curious about information security, privacy, compliance and data — especially where technical decisions affect people and everyday work. I don’t have a single specialism picked out yet. For now, I’m interested in learning how different parts of technology fit together.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="content-section section-grid">
+      <div class="section-label"><span>02</span><p>Experience</p></div>
+      <div class="section-content" data-reveal>
+        <div class="experience-heading">
+          <div>
+            <h2>Information Security Intern</h2>
+            <p class="secondary-line">Intel · Remediation &amp; Enforcement Management</p>
           </div>
+          <p class="experience-length">11 months</p>
         </div>
-        <div class="hero-visual hero-visual-main" aria-hidden="true">
-          <figure class="profile-frame glass">
-            <img src="profile.jpeg" alt="Emlin Maria Roy" class="profile-photo">
-          </figure>
-        </div>
+        <p class="body-copy">I worked with the team on vulnerability management and remediation workflows, using tools including Splunk, Tenable.sc and Wiz. The work also involved troubleshooting, dashboards and internal tools that supported security operations.</p>
+        <p class="detail-line"><span>Areas I worked across</span> Vulnerability management · Remediation · Troubleshooting · Dashboards · Internal tools</p>
       </div>
     </section>
 
-    <section id="about" class="section reveal">
-      <h3>About Me</h3>
-      <div class="about-layout">
-        <div class="about-photo-card glass">
-          <figure class="profile-frame profile-frame-about">
-            <img src="profile.jpeg" alt="Emlin Maria Roy" class="profile-photo about-photo">
-          </figure>
-        </div>
-        <div class="about-copy glass about-panel">
-          <p class="about-kicker">What Sets Me Apart from Other Freshers</p>
-          <p class="about-lead">
-            M.Tech Big Data Analytics student at VIT Vellore with real-world experience, quantified impact, 
-            and proven ability to learn fast and deliver results.
-          </p>
-          <div class="about-highlights" aria-label="About highlights">
-            <span>11-Month Intel Internship</span>
-            <span>Production Tools Built</span>
-            <span>8.79 CGPA</span>
-            <span>Fast Learner</span>
-          </div>
-          <div class="about-text">
-            <p>
-              <strong>Real engineering experience:</strong> 11-month Intel InfoSec internship building production tools - 
-              created operational reports for security metrics tracking, automated vulnerability tracking workflows, 
-              developed technical documentation deployed across multiple teams, and contributed to campaign automation projects. 
-              Worked with enterprise security tools in real production environments.
-            </p>
-            <p>
-              <strong>Fast learner:</strong> Zero InfoSec background → contributing to production systems within months. 
-              Learned Splunk, Wiz, Tenable, and Dynatrace on the job, proving ability to pick up new tools quickly and 
-              apply them effectively.
-            </p>
-            <p>
-              <strong>Technical versatility:</strong> Full-stack development (Flutter, Angular, MongoDB), machine learning 
-              (disaster prediction using ensemble methods), big data analytics (Hadoop, Spark, Hive), and cloud platforms. 
-              Comfortable building across the entire stack.
-            </p>
-            <p>
-              <strong>Strong foundation:</strong> 9.32 B.Tech, 8.79 M.Tech (ongoing) - academic excellence backed by 
-              practical application in shipping real code and building production systems.
-            </p>
-          </div>
+    <section id="projects" class="content-section section-grid">
+      <div class="section-label"><span>03</span><p>Projects</p></div>
+      <div class="section-content" data-reveal>
+        <p class="section-intro">A few projects from my existing portfolio.</p>
+        <div class="project-list">
+          <article class="project-row">
+            <span class="project-number">01</span>
+            <div>
+              <h3>Resource Recovery Planner</h3>
+              <p>A disaster-response project connecting people with nearby resources such as ambulances, shelters and supplies, using real-time geolocation and dashboards.</p>
+              <p class="project-tools">Flutter · Angular · MongoDB · Google Maps API · Firebase</p>
+            </div>
+          </article>
+          <article class="project-row">
+            <span class="project-number">02</span>
+            <div>
+              <h3>Disaster Prediction Model</h3>
+              <p>A machine-learning model for predicting natural disasters from historical weather, geographic and demographic data, using an ensemble approach.</p>
+              <p class="project-tools">Python · Scikit-learn · Pandas · Random Forest · SVM · Gradient Boosting</p>
+            </div>
+          </article>
+          <article class="project-row">
+            <span class="project-number">03</span>
+            <div>
+              <h3>Multi-Salon Management App</h3>
+              <p>An Android appointment-booking app with real-time availability, customer management and payment integration.</p>
+              <p class="project-tools">Flutter · Firebase · REST APIs · Real-time Database</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="education" class="section reveal">
-      <h3>Education</h3>
-      <div class="grid cards-2">
-        <article class="card glass">
-          <h4>🎓 VIT Vellore</h4>
-          <p><strong>M.Tech in Computer Science & Engineering</strong></p>
-          <p>Specialization: Big Data Analytics | 2024–2026</p>
-          <p><strong>CGPA: 8.79 / 10</strong> (Ongoing)</p>
-          <p style="margin-top: 8px; font-size: 0.9em; color: var(--muted);">Focus: Hadoop, Spark, Hive, Machine Learning, Data Analytics</p>
+    <section id="education" class="content-section section-grid">
+      <div class="section-label"><span>04</span><p>Education</p></div>
+      <div class="section-content education-list" data-reveal>
+        <article class="education-row">
+          <div><h3>M.Tech, Computer Science &amp; Engineering</h3><p class="secondary-line">Big Data Analytics · VIT Vellore</p></div>
+          <p class="education-detail">2024–2026 <span>CGPA 8.79 / 10</span></p>
         </article>
-        <article class="card glass">
-          <h4>🎓 APJ Abdul Kalam Technological University</h4>
-          <p><strong>B.Tech in Computer Science & Engineering</strong></p>
-          <p>Minor: Electrical & Electronics Engineering | 2020–2024</p>
-          <p><strong>CGPA: 9.32 / 10</strong></p>
-          <p style="margin-top: 8px; font-size: 0.9em; color: var(--muted);">Strong foundation in algorithms, data structures, and software engineering</p>
+        <article class="education-row">
+          <div><h3>B.Tech, Computer Science</h3><p class="secondary-line">Minor in Electrical &amp; Electronics Engineering · APJ Abdul Kalam Technological University</p></div>
+          <p class="education-detail">2020–2024 <span>CGPA 9.32 / 10</span></p>
         </article>
       </div>
     </section>
 
-    <section id="certifications" class="section reveal">
-      <h3>Certifications & Training</h3>
-      <div class="grid cards-3">
-        <article class="card glass">
-          <h4>📜 NPTEL-SWAYAM</h4>
-          <p><strong>Programming, Data Structures & Algorithms in Python</strong></p>
-          <p style="margin-top: 8px; font-size: 0.9em; color: var(--muted);">Comprehensive course covering algorithmic thinking and problem-solving</p>
-        </article>
-        <article class="card glass">
-          <h4>🌐 British Council English Score</h4>
-          <p><strong>CEFR-C1 Level</strong></p>
-          <p style="margin-top: 8px; font-size: 0.9em; color: var(--muted);">Advanced professional English proficiency</p>
-        </article>
-        <article class="card glass">
-          <h4>🤖 Machine Learning Training</h4>
-          <p><strong>NextGenPro, Kochi</strong></p>
-          <p style="margin-top: 8px; font-size: 0.9em; color: var(--muted);">Intensive hands-on ML training with real-world applications</p>
-        </article>
+    <section id="skills" class="content-section section-grid">
+      <div class="section-label"><span>05</span><p>Skills</p></div>
+      <div class="section-content skills-list" data-reveal>
+        <div class="skill-row"><h3>Security &amp; operations</h3><p>Splunk · Tenable.sc · Wiz · Dynatrace · BigFix · Vulnerability management · Remediation workflows · Troubleshooting</p></div>
+        <div class="skill-row"><h3>Programming</h3><p>Python · Java · C · Dart · JavaScript · SQL · PHP</p></div>
+        <div class="skill-row"><h3>Data &amp; machine learning</h3><p>MySQL · MongoDB · PostgreSQL · Firebase · Hadoop · Spark · Hive · MapReduce · Scikit-learn · Pandas · NumPy</p></div>
+        <div class="skill-row"><h3>Applications &amp; web</h3><p>Flutter · Angular · Android Studio · REST APIs</p></div>
+        <p class="skill-note">The tools and technologies here come from my internship, coursework and projects. My experience with each varies; I’m still building depth.</p>
       </div>
     </section>
 
-    <section id="projects" class="section reveal">
-      <h3>Featured Projects</h3>
-      <div class="grid cards-3">
-        <article class="card glass">
-          <h4>🌍 Resource Recovery Planner (Disaster Management System)</h4>
-          <p>Full-stack disaster response app connecting affected people with nearest resources (ambulances, shelters, supplies) using real-time geolocation.</p>
-          <ul>
-            <li><strong>Tech:</strong> Flutter, Angular, MongoDB, Google Maps API, Firebase</li>
-            <li><strong>Features:</strong> Real-time geolocation, smart resource matching, live dashboards, REST APIs</li>
-            <li><strong>Purpose:</strong> Help disaster victims quickly find and access nearby emergency resources</li>
-          </ul>
-        </article>
-        <article class="card glass">
-          <h4>🤖 Disaster Prediction Model (Machine Learning)</h4>
-          <p>ML model predicting natural disasters using historical weather, geography, and demographic data.</p>
-          <ul>
-            <li><strong>Tech:</strong> Python, Scikit-learn, Pandas, Ensemble Methods (Random Forest, SVM, Gradient Boosting)</li>
-            <li><strong>Approach:</strong> Feature engineering, cross-validation, ensemble voting classifier</li>
-            <li><strong>Purpose:</strong> Early warning system prototype for Kerala flood-prone regions</li>
-          </ul>
-        </article>
-        <article class="card glass">
-          <h4>📱 Multi-Salon Management App</h4>
-          <p>Android app for salon appointment booking with real-time availability, customer management, and payment integration.</p>
-          <ul>
-            <li><strong>Tech:</strong> Flutter, Firebase, REST APIs, Real-time Database</li>
-            <li><strong>Features:</strong> Two-sided marketplace, live booking, payment gateway, push notifications</li>
-            <li><strong>Purpose:</strong> Digitized booking process to prevent double-bookings and streamline salon operations</li>
-          </ul>
-        </article>
+    <section id="certifications" class="content-section section-grid">
+      <div class="section-label"><span>06</span><p>Certifications</p></div>
+      <div class="section-content certification-list" data-reveal>
+        <article><h3>NPTEL–SWAYAM</h3><p>Programming, Data Structures &amp; Algorithms in Python</p></article>
+        <article><h3>British Council English Score</h3><p>CEFR C1</p></article>
+        <article><h3>NextGenPro, Kochi</h3><p>Machine-learning training</p></article>
       </div>
     </section>
 
-    <section id="experience" class="section reveal">
-      <h3>Experience & Achievements</h3>
-      <div class="grid cards-2">
-        <article class="card glass">
-          <h4>🏢 Intel Corporation - Information Security Operations Intern</h4>
-          <p><strong>Intel InfoSec Team | July 2025 - May 2026 | 11 months</strong></p>
-          <p><strong>Engineering Contributions:</strong></p>
-          <ul style="margin-top: 8px; font-size: 0.95em; line-height: 1.6;">
-            <li>✅ Created operational reports for tracking security metrics and vulnerability status across enterprise systems</li>
-            <li>✅ Automated vulnerability tracking workflows to streamline repetitive manual processes</li>
-            <li>✅ Developed and deployed technical documentation for BigFix patch management and Dynatrace monitoring used across multiple teams</li>
-            <li>✅ Contributed to campaign automation projects and security tooling improvements</li>
-            <li>✅ Collaborated with cross-functional engineering teams on security operations and process improvements</li>
-          </ul>
-          <p style="margin-top: 12px; font-size: 0.9em; color: var(--accent-2);"><strong>Tech Stack:</strong> Splunk | Wiz | Tenable | Dynatrace | BigFix | Python scripting</p>
-          <p style="margin-top: 8px; font-size: 0.9em; font-style: italic;"><strong>Key Learning:</strong> Learned enterprise security tools from scratch and applied them in production environments</p>
-        </article>
-        <article class="card glass">
-          <h4>🎯 Academic Excellence</h4>
-          <p><strong>Consistent High Performance</strong></p>
-          <p>Maintained exceptional academic performance with 9.32 CGPA in B.Tech and 8.79 CGPA in M.Tech (Big Data Analytics). Strong foundation in algorithms, data structures, machine learning, and big data technologies through coursework and hands-on projects.</p>
-          <p style="margin-top: 8px; font-size: 0.9em; color: var(--accent-2);"><strong>Key Courses:</strong> Machine Learning, Big Data Analytics, Advanced Algorithms, Database Systems</p>
-        </article>
-        <article class="card glass">
-          <h4>💻 Machine Learning Training</h4>
-          <p><strong>NextGenPro, Kochi</strong></p>
-          <p>Completed intensive ML training program covering supervised and unsupervised learning, neural networks, and practical model deployment. Applied learning to disaster prediction project using ensemble techniques and achieved improved accuracy through voting classifiers.</p>
-        </article>
-        <article class="card glass">
-          <h4>🏆 NPTEL-SWAYAM Certification</h4>
-          <p><strong>Programming, Data Structures & Algorithms</strong></p>
-          <p>Successfully completed comprehensive course in Python programming with focus on algorithmic thinking, data structures, and problem-solving. Applied concepts to various academic and personal projects involving data manipulation and analysis.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="section reveal">
-      <h3>Technical Skills & Expertise</h3>
-      <div class="grid cards-3">
-        <article class="card glass">
-          <h4>💻 Programming & Languages</h4>
-          <p><strong>Core:</strong> Python, Java, C, Dart, JavaScript, SQL</p>
-          <p><strong>Databases:</strong> MongoDB, MySQL, PostgreSQL, Firebase</p>
-        </article>
-        <article class="card glass">
-          <h4>🚀 Frameworks & Big Data</h4>
-          <p><strong>Web/Mobile:</strong> Flutter, Angular, Android Studio</p>
-          <p><strong>Big Data:</strong> Hadoop, Spark, Hive, MapReduce</p>
-          <p><strong>ML:</strong> Scikit-learn, Pandas, NumPy</p>
-        </article>
-        <article class="card glass">
-          <h4>🔧 Cloud & Security Tools</h4>
-          <p><strong>Security:</strong> Splunk, Wiz, Tenable, Dynatrace, BigFix</p>
-          <p><strong>Dev Tools:</strong> Git, VS Code, REST APIs, Python scripting</p>
-          <p><strong>Exposure:</strong> AWS, Azure, Docker, Kubernetes concepts</p>
-        </article>
-      </div>
-      <div class="grid cards-2" style="margin-top: 20px;">
-        <article class="card glass">
-          <h4>🎯 What I Bring</h4>
-          <p><strong>Fast Learner:</strong> Zero → Contributing in production environments<br>
-          <strong>Builder:</strong> Dashboards, automation, documentation, tools<br>
-          <strong>Versatile:</strong> Full-stack + ML + Big Data + Security operations<br>
-          <strong>Team Player:</strong> Cross-functional collaboration on enterprise projects</p>
-        </article>
-        <article class="card glass">
-          <h4>💼 Soft Skills</h4>
-          <p>Cross-functional collaboration • Technical documentation • Data-driven insights • Pattern analysis • Problem investigation • Stakeholder communication • Adaptability • Research skills</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section reveal">
-      <h3>Let's Connect</h3>
-      <p>Whether it's learning a new tech stack, collaborating across teams, or diving into unfamiliar domains - I ramp up quickly and deliver practical value. Looking for roles in software development, data analytics, business analysis, or IT operations where I can contribute from day one.</p>
+    <section id="contact" class="contact-section">
+      <p class="eyebrow">07 / Contact</p>
+      <h2>If you’d like to talk, I’m easy to reach.</h2>
       <div class="contact-links">
-        <a class="btn primary" href="mailto:emlinmariaroy@gmail.com">📧 Email Me</a>
-        <a class="btn ghost" href="tel:+918848543301">📱 Call</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/emlin-maria-roy-9880701bb" target="_blank" rel="noreferrer">💼 LinkedIn</a>
-        <a class="btn ghost" href="https://github.com/EmlinMariaRoy" target="_blank" rel="noreferrer">💻 GitHub</a>
+        <a href="mailto:emlinmariaroy@gmail.com">Email <span aria-hidden="true">↗</span></a>
+        <a href="tel:+918848543301">Phone <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/emlin-maria-roy-9880701bb" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/EmlinMariaRoy" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>© <span id="year"></span> Emlin Maria Roy. Built with passion for creating meaningful solutions.</p>
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Emlin Maria Roy</p>
+    <p>A small record of what I’ve studied and worked on so far.</p>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
