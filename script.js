@@ -1,64 +1,43 @@
-const lines = [
-  "I build intelligent solutions and turn data into insights.",
-  "I create full-stack applications that solve real problems.",
-  "I develop machine learning models that make predictions.",
-  "I design scalable systems with clean, efficient code."
-];
-
-const typingEl = document.getElementById("typing");
-let lineIndex = 0;
-let charIndex = 0;
-let deleting = false;
-
-function typeLoop() {
-  if (!typingEl) return;
-  const current = lines[lineIndex];
-
-  if (!deleting) {
-    typingEl.textContent = current.slice(0, ++charIndex);
-    if (charIndex === current.length) {
-      deleting = true;
-      setTimeout(typeLoop, 1400);
-      return;
-    }
-  } else {
-    typingEl.textContent = current.slice(0, --charIndex);
-    if (charIndex === 0) {
-      deleting = false;
-      lineIndex = (lineIndex + 1) % lines.length;
-    }
-  }
-  setTimeout(typeLoop, deleting ? 25 : 45);
-}
-
-typeLoop();
-
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("show");
-      }
-    });
-  },
-  { threshold: 0.15 }
-);
-
-document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-const toggleBtn = document.getElementById("themeToggle");
+const themeToggle = document.getElementById("themeToggle");
 const savedTheme = localStorage.getItem("portfolio-theme");
-if (savedTheme === "light") {
-  document.body.classList.add("light");
-  if (toggleBtn) toggleBtn.textContent = "☀️";
+const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+if (savedTheme === "dark" || (savedTheme === null && prefersDark)) {
+  document.body.classList.add("dark");
 }
 
-toggleBtn?.addEventListener("click", () => {
-  document.body.classList.toggle("light");
-  const isLight = document.body.classList.contains("light");
-  localStorage.setItem("portfolio-theme", isLight ? "light" : "dark");
-  toggleBtn.textContent = isLight ? "☀️" : "🌙";
-});
+function updateThemeControl() {
+  const isDark = document.body.classList.contains("dark");
+  const icon = themeToggle.querySelector("[aria-hidden='true']");
+  if (icon) icon.textContent = isDark ? "☼" : "◐";
+  themeToggle.setAttribute("aria-label", "Toggle dark mode");
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+}
+
+if (themeToggle) {
+  updateThemeControl();
+  themeToggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+    const isDark = document.body.classList.contains("dark");
+    localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
+    updateThemeControl();
+  });
+}
+
+const revealItems = document.querySelectorAll("[data-reveal]");
+if ("IntersectionObserver" in window) {
+  document.body.classList.add("js-ready");
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealItems.forEach((item) => revealObserver.observe(item));
+} else {
+  revealItems.forEach((item) => item.classList.add("is-visible"));
+}
